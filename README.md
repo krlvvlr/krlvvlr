@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Valeriy Krylov 👋
 
-<!--
-**krlvvlr/krlvvlr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python Developer | Telegram Bots | AI Automation
 
-Here are some ideas to get you started:
+I build Telegram bots, AI assistants and automation tools for business and digital projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### WaterBot
+Telegram bot for automated content protection and watermarking.
+
+### FinanceBot
+Telegram bot for personal finance tracking, reports and analytics.
+
+## Tech Stack
+
+Python • Aiogram • SQLite • OpenPyXL • Pillow • MoviePy • AI APIs
+
+## Focus
+
+- Telegram bots
+- AI assistants
+- Business automation
+- Digital product development
+
+## @krlvvlr
+
+GitHub: https://github.com/krlvvlr
